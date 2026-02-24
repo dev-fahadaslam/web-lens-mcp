@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "rubber-duck-scraper"
+version = "0.1.0"
+description = "Python MCP server with Playwright-based JS rendering, structured metadata extraction, PDF support, and multi-page crawling"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.0.0",
+    "playwright>=1.40.0",
+    "beautifulsoup4>=4.12.0",
+    "lxml>=5.0.0",
+    "trafilatura>=1.8.0",
+    "pdfplumber>=0.10.0",
+    "httpx>=0.27.0",
+    "extruct>=0.16.0",
+]
+
+[project.scripts]
+rubber-duck-scraper = "server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
